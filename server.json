@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.edge-ivaikin-group/founder-engineering-skills",
+  "name": "io.github.Edge-Ivaikin-Group/founder-engineering-skills",
   "title": "Founder Engineering Skills MCP",
   "description": "Read-only MCP server for Kelly-safe decisions, CRT/CLD/STPA RCA validation, and founder skills.",
   "version": "1.0.0",

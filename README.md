@@ -96,7 +96,7 @@ args = ["/path/to/founder-engineering-skills/mcp_server.py"]
 
 ### Official MCP Registry (`registry.modelcontextprotocol.io`)
 
-This repository ships a schema-compliant `server.json` manifest targeting namespace `io.github.edge-ivaikin-group/founder-engineering-skills`. Once published to PyPI and indexed in the Official MCP Registry, clients supporting `uvx` can launch it directly:
+This repository ships a schema-compliant `server.json` manifest targeting namespace `io.github.Edge-Ivaikin-Group/founder-engineering-skills`. Once published to PyPI and indexed in the Official MCP Registry, clients supporting `uvx` can launch it directly:
 
 ```bash
 uvx --from founder-engineering-skills founder-engineering-skills-mcp

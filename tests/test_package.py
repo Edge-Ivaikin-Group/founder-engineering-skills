@@ -340,7 +340,7 @@ class TestSkillsAndManifestAndSecurityAudit(unittest.TestCase):
     def test_server_json_manifest_is_valid(self) -> None:
         manifest = json.loads((PACKAGE_ROOT / "server.json").read_text(encoding="utf-8"))
         self.assertTrue(manifest["$schema"].startswith("https://static.modelcontextprotocol.io/schemas/"))
-        self.assertEqual(manifest["name"], "io.github.edge-ivaikin-group/founder-engineering-skills")
+        self.assertEqual(manifest["name"], "io.github.Edge-Ivaikin-Group/founder-engineering-skills")
         self.assertLessEqual(len(manifest["description"]), 100)
         self.assertEqual(manifest["repository"]["source"], "github")
         self.assertEqual(
