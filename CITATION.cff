@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "Founder Engineering Skills & Deterministic Agent Governance MCP"
+message: "If you reference this deterministic agent governance architecture, invariant-enforced SKILL.md protocols, or Kelly-safe decision engine, please cite it using this metadata."
+type: software
+version: "1.0.0"
+date-released: "2026-12-31"
+license: Apache-2.0
+url: "https://edgeivaikin.com/articles/deterministic-agent-governance/"
+repository-code: "https://github.com/Edge-Ivaikin-Group/founder-engineering-skills"
+authors:
+  - family-names: "Ivaikin"
+    given-names: "Timothy"
+    website: "https://ivaikin.com/"
+    affiliation: "Edge Ivaikin Group"
+keywords:
+  - "model-context-protocol"
+  - "agent-skills"
+  - "deterministic-agent-governance"
+  - "stpa"
+  - "current-reality-tree"
+  - "causal-loop-diagram"
+  - "kelly-criterion"
+  - "prior-art"
